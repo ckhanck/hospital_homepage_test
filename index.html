@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온결 피부과</title>
+<meta name="claude:search" content="가상의 피부과 '온결 피부과'를 위한 원페이지 병원 홈페이지 샘플입니다. 병원 소개, 진료 과목 탭, 의료진, 진료 시간과 오시는 길, 상담 예약 폼을 한 페이지에서 스크롤하며 봅니다. 화이트와 베이지, 골드 톤에 아치형 창과 세럼 병 일러스트가 들어간 차분하고 고급스러운 클리닉 웹사이트입니다.">
+<meta name="description" content="온결 피부과 — 피부의 결을 존중하는 진료. 피부질환, 레이저·색소, 리프팅·탄력, 스킨케어.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="온결 피부과 홈">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 29V15a11 11 0 0 1 22 0v14" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 29V16a5 5 0 0 1 10 0v13" fill="none" stroke="var(--gold)" stroke-width="1.6"/></svg>
+      <span>온결 피부과</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기"><span></span><span></span></button>
+    <nav class="menu" id="menu">
+      <a href="#about">병원 소개</a>
+      <a href="#care">진료 과목</a>
+      <a href="#doctors">의료진</a>
+      <a href="#visit">진료 안내</a>
+      <a class="btn btn-sm" href="#reserve">상담 예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero band">
+    <div class="hero-in">
+      <div class="hero-text reveal">
+        <p class="kicker">피부과 전문 진료 · 서울 강남</p>
+        <h1>피부가 가진 결을<br>가장 건강하게</h1>
+        <p class="lead">정확한 진단에서 시작해, 꼭 필요한 시술만 권합니다. 오늘의 고민부터 오래 지켜갈 피부까지 온결이 함께합니다.</p>
+        <div class="cta">
+          <a class="btn" href="#reserve">진료 상담 예약</a>
+          <a class="btn btn-ghost" href="#care">진료 과목 보기</a>
+        </div>
+      </div>
+      <figure class="hero-pic reveal" aria-hidden="true">
+        <svg viewBox="0 0 560 600" preserveAspectRatio="xMidYMax meet">
+          <defs>
+            <linearGradient id="gArch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--beige)"/><stop offset="1" style="stop-color:var(--sand)"/></linearGradient>
+            <linearGradient id="gWin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--light)"/><stop offset="1" style="stop-color:var(--beige)"/></linearGradient>
+            <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--glass1)"/><stop offset=".55" style="stop-color:var(--glass2)"/><stop offset="1" style="stop-color:var(--glass1)"/></linearGradient>
+            <radialGradient id="gSun"><stop offset="0" style="stop-color:var(--gold);stop-opacity:.45"/><stop offset="1" style="stop-color:var(--gold);stop-opacity:0"/></radialGradient>
+            <linearGradient id="gDrop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--light)"/><stop offset="1" style="stop-color:var(--glass2)"/></linearGradient>
+            <ellipse id="leaf" cx="0" cy="0" rx="17" ry="9"/>
+          </defs>
+          <path d="M40 600V270a240 240 0 0 1 480 0v330z" fill="url(#gArch)"/>
+          <path d="M120 600V292a160 160 0 0 1 320 0v308z" fill="url(#gWin)"/>
+          <path d="M120 292a160 160 0 0 1 320 0" fill="none" stroke="var(--gold)" stroke-width="1.5" opacity=".7"/>
+          <circle cx="330" cy="230" r="130" fill="url(#gSun)"/>
+          <!-- 유칼립투스 가지 -->
+          <g class="branch">
+            <path d="M150 470C170 400 175 330 215 250" fill="none" stroke="var(--beige2)" stroke-width="3" stroke-linecap="round"/>
+            <g fill="var(--sage)">
+              <use href="#leaf" transform="translate(160 430) rotate(-30)"/><use href="#leaf" transform="translate(183 410) rotate(20)"/>
+              <use href="#leaf" transform="translate(168 380) rotate(-40)"/><use href="#leaf" transform="translate(192 355) rotate(15)"/>
+              <use href="#leaf" transform="translate(182 320) rotate(-50)"/><use href="#leaf" transform="translate(206 298) rotate(5)"/>
+              <use href="#leaf" transform="translate(203 268) rotate(-60)"/>
+            </g>
+          </g>
+          <!-- 받침대 -->
+          <rect x="110" y="478" width="340" height="18" rx="3" fill="var(--beige2)"/>
+          <rect x="110" y="478" width="340" height="3" rx="1.5" fill="var(--light)" opacity=".8"/>
+          <rect x="126" y="496" width="308" height="104" fill="var(--beige)"/>
+          <ellipse cx="290" cy="479" rx="88" ry="9" fill="var(--ink)" opacity=".12"/>
+          <!-- 세럼 병 -->
+          <rect x="232" y="300" width="116" height="178" rx="24" fill="url(#gGlass)"/>
+          <rect x="246" y="318" width="9" height="140" rx="4.5" fill="var(--light)" opacity=".55"/>
+          <rect x="254" y="372" width="72" height="62" rx="3" fill="var(--light)"/>
+          <path d="M268 392a22 22 0 0 1 44 0v26" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
+          <path d="M268 392v26" stroke="var(--gold)" stroke-width="1.4"/>
+          <rect x="264" y="270" width="52" height="34" rx="6" fill="var(--gold)"/>
+          <rect x="270" y="274" width="6" height="26" rx="3" fill="var(--light)" opacity=".45"/>
+          <rect x="274" y="196" width="32" height="80" rx="16" fill="var(--bulb)"/>
+          <rect x="280" y="206" width="5" height="54" rx="2.5" fill="var(--light)" opacity=".3"/>
+          <!-- 떨어지는 방울 -->
+          <g class="drop">
+            <path d="M398 330c0 0-16 22-16 34a16 16 0 0 0 32 0c0-12-16-34-16-34z" fill="url(#gDrop)" stroke="var(--gold)" stroke-width="1"/>
+            <circle cx="392" cy="362" r="3.5" fill="var(--light)"/>
+          </g>
+          <ellipse cx="398" cy="474" rx="26" ry="4" fill="none" stroke="var(--gold)" stroke-width="1" opacity=".6"/>
+        </svg>
+      </figure>
+    </div>
+    <ul class="strip reveal">
+      <li><span class="lbl">오늘 진료</span><b id="todayHours">10:00 – 19:00</b><em id="todayState"></em></li>
+      <li><span class="lbl">대표 전화</span><b>02-000-0000</b></li>
+      <li><span class="lbl">위치</span><b>샘플역 3번 출구 도보 2분</b></li>
+    </ul>
+    <p class="sample-note">가상의 병원으로 만든 홈페이지 샘플입니다. 이름, 연락처, 주소는 실제와 관계없습니다.</p>
+  </section>
+
+  <section class="band about" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>피부의 결을 존중하는 진료</h2>
+        <p>피부는 사람마다 두께도, 회복 속도도 다릅니다. 온결은 유행보다 지금 내 피부에 맞는 답을 찾는 데 시간을 씁니다.</p>
+      </div>
+      <div class="values">
+        <article class="reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="M30 30l10 10"/><path d="M15 21h12M21 15v12"/></svg>
+          <h3>진단이 먼저입니다</h3>
+          <p>피부 확대 진단기와 문진으로 원인을 먼저 확인하고, 그 결과를 함께 보며 설명드립니다.</p>
+        </article>
+        <article class="reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8c0 0-12 15-12 23a12 12 0 0 0 24 0c0-8-12-23-12-23z"/><path d="M19 32a5 5 0 0 0 5 5"/></svg>
+          <h3>필요한 만큼만</h3>
+          <p>불필요한 패키지는 권하지 않습니다. 시술의 범위와 비용, 회복 기간을 시작 전에 분명히 안내합니다.</p>
+        </article>
+        <article class="reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="28" rx="3"/><path d="M9 19h30M17 7v8M31 7v8M17 28l5 5 9-9"/></svg>
+          <h3>끝까지 관리합니다</h3>
+          <p>시술 후 경과를 기록하고 재진 일정을 챙겨, 결과가 오래 유지되도록 홈케어까지 안내합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band care" id="care">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>진료 과목</h2>
+        <p>질환 치료부터 미용 시술까지, 피부과 전문의가 직접 상담하고 시술합니다.</p>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="진료 과목" id="tabs"></div>
+      <div class="panel reveal" id="panel" role="tabpanel" tabindex="0"></div>
+    </div>
+  </section>
+
+  <section class="band doctors" id="doctors">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>의료진</h2>
+        <p>첫 상담부터 시술, 경과 확인까지 같은 의사가 맡습니다.</p>
+      </div>
+      <div class="docs">
+        <article class="doc reveal">
+          <div class="portrait" aria-hidden="true"><span>윤</span></div>
+          <div>
+            <p class="role">대표원장 · 피부과 전문의</p>
+            <h3>윤서진 원장</h3>
+            <p class="focus">여드름·흉터, 색소 질환, 레이저 토닝</p>
+            <p>“같은 기미라도 원인이 다르면 치료도 달라야 합니다. 서두르지 않고 피부 반응을 보며 단계를 밟습니다.”</p>
+          </div>
+        </article>
+        <article class="doc reveal">
+          <div class="portrait" aria-hidden="true"><span>한</span></div>
+          <div>
+            <p class="role">원장 · 피부과 전문의</p>
+            <h3>한도윤 원장</h3>
+            <p class="focus">리프팅·탄력, 아토피 피부염, 두피 질환</p>
+            <p>“자연스러운 변화가 가장 오래갑니다. 얼굴 전체의 균형을 보고 꼭 필요한 부위만 다룹니다.”</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band visit" id="visit">
+    <div class="wrap visit-grid">
+      <div class="reveal">
+        <h2>진료 시간</h2>
+        <table class="hours" id="hours">
+          <tbody>
+            <tr data-d="1 2 4 5"><th>월 · 화 · 목 · 금</th><td>10:00 – 19:00</td></tr>
+            <tr data-d="3"><th>수요일 <small>야간 진료</small></th><td>10:00 – 21:00</td></tr>
+            <tr data-d="6"><th>토요일</th><td>09:30 – 15:00</td></tr>
+            <tr data-d="0" class="off"><th>일요일 · 공휴일</th><td>휴진</td></tr>
+          </tbody>
+        </table>
+        <p class="note">점심시간 13:00 – 14:00 · 토요일은 점심시간 없이 진료합니다.<br>접수는 진료 종료 30분 전에 마감됩니다.</p>
+      </div>
+      <div class="reveal">
+        <h2>오시는 길</h2>
+        <div class="map" aria-label="병원 위치 약도">
+          <svg viewBox="0 0 400 260" role="img" aria-label="샘플역 3번 출구에서 병원까지의 약도">
+            <rect width="400" height="260" fill="var(--sand)"/>
+            <g fill="var(--beige)"><rect x="20" y="20" width="110" height="70" rx="4"/><rect x="20" y="170" width="110" height="70" rx="4"/><rect x="270" y="20" width="110" height="70" rx="4"/><rect x="270" y="170" width="110" height="70" rx="4"/><rect x="160" y="20" width="80" height="70" rx="4"/></g>
+            <rect x="0" y="112" width="400" height="36" fill="var(--bg)"/>
+            <rect x="142" y="0" width="22" height="260" fill="var(--bg)"/>
+            <rect x="248" y="0" width="16" height="260" fill="var(--bg)"/>
+            <circle cx="153" cy="160" r="11" fill="var(--ink)"/><text x="153" y="164" text-anchor="middle" class="m-ic">3</text>
+            <text x="60" y="200" class="m-lbl">샘플역</text>
+            <path d="M164 160H215V170" fill="none" stroke="var(--gold)" stroke-width="2" stroke-dasharray="4 4"/>
+            <rect x="170" y="170" width="78" height="70" rx="4" fill="var(--gold)"/>
+            <text x="209" y="210" text-anchor="middle" class="m-lbl m-on">온결</text>
+            <text x="325" y="135" text-anchor="middle" class="m-road">샘플로</text>
+          </svg>
+        </div>
+        <dl class="addr">
+          <div><dt>주소</dt><dd>서울특별시 강남구 샘플로 123, 온결빌딩 4층</dd></div>
+          <div><dt>지하철</dt><dd>샘플역 3번 출구에서 직진 80m</dd></div>
+          <div><dt>주차</dt><dd>건물 지하 주차장 2시간 무료</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band reserve" id="reserve">
+    <div class="wrap reserve-grid">
+      <div class="reveal">
+        <h2>상담 예약</h2>
+        <p>남겨주신 연락처로 진료 시간 안에 확인 전화를 드립니다. 당일 진료는 전화로 문의해 주세요.</p>
+        <p class="tel">02-000-0000</p>
+      </div>
+      <form class="form reveal" id="form" novalidate>
+        <div class="row2">
+          <label>이름<input name="name" id="f-name" autocomplete="name" required></label>
+          <label>연락처<input name="tel" id="f-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required></label>
+        </div>
+        <div class="row2">
+          <label>희망 진료<select name="type" id="f-type" required></select></label>
+          <label>희망 날짜<input name="date" id="f-date" type="date" required></label>
+        </div>
+        <label>문의 내용 <span class="opt">(선택)</span><textarea name="msg" id="f-msg" rows="4" placeholder="고민되는 부위나 증상을 적어주세요"></textarea></label>
+        <label class="check"><input type="checkbox" id="f-agree" required> 개인정보 수집 및 이용에 동의합니다</label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn" type="submit">예약 신청</button>
+        <div class="done" id="done" hidden>
+          <h3>입력이 확인되었습니다</h3>
+          <p id="doneText"></p>
+          <p class="opt">이 페이지는 샘플이어서 실제로 접수되지는 않습니다.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot band">
+  <div class="wrap foot-in">
+    <div>
+      <p class="logo-txt">온결 피부과</p>
+      <p>서울특별시 강남구 샘플로 123, 온결빌딩 4층 · 대표 윤서진 · 사업자등록번호 000-00-00000</p>
+      <p>대표 전화 02-000-0000</p>
+    </div>
+    <p class="copy">© 2026 Ongyeol Dermatology (sample)</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
